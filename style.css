@@ -1,0 +1,268 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.spacer {
+    min-height: 50vh;
+}
+
+::selection {
+    background-color: var(--primary-color);
+    color: #ffffff;
+}
+
+:root {
+    --primary-color: #0B104A;
+    --text-color: #4a5355;
+    --accent-color: #525fe1;
+    --accent-color-2: #F26B65;
+}
+
+body {
+    font-family: "DM Sans", sans-serif;
+    background-color: #ffffff;
+}
+
+/* Container */
+
+.container {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+/* Global Styles */
+
+h1 {
+    color: var(--primary-color);
+    font-family: "Jost", sans-serif;
+    font-size: 4rem;
+    font-weight: 700;
+}
+
+h2,
+h3,
+h4 {
+    color: var(--primary-color);
+    font-family: "Jost", sans-serif;
+}
+
+p {
+    color: var(--text-color);
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-color);
+    font-size: 1rem;
+    font-weight: 600;
+    font-family: "Jost", sans-serif;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+}
+
+/* Header Start */
+
+.header {
+    border-bottom: 1px solid #b8b2b2;
+    padding: 30px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar a {
+    font-size: 1.2rem;
+    margin: 15px;
+    transition: all 0.3s ease;
+}
+
+.navbar a:hover {
+    color: var(--accent-color);
+}
+
+.header-btn {
+    color: #ffffff;
+    background-color: var(--accent-color);
+    border: none;
+    padding: 15px 30px;
+    border-radius: 2px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.sign-in {
+    background-color: #ffffff;
+    color: var(--primary-color);
+}
+
+.sign-in:hover {
+    color: var(--accent-color);
+}
+
+/* Hero Start */
+
+.hero {
+    padding-top: 160px;
+    height: 134vh;
+    background: url(Assets/Images/home-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.hero-flex {
+    display: flex;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1 1 50%;
+}
+
+.hero-title>span {
+    color: var(--accent-color);
+}
+
+.hero-title {
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+
+.hero-description {
+    margin-bottom: 20px;
+    width: 80%;
+}
+
+
+.input-search {
+    border: 1px solid #717171;
+    padding: 20px;
+    border-radius: 3px;
+    width: 70%;
+}
+
+.input-search::placeholder {
+    font-size: 1rem;
+    font-weight: 400;
+    color: #555151;
+}
+
+.input-search:focus {
+    outline: 1px solid var(--accent-color);
+}
+
+.search-btn {
+    background-color: var(--accent-color);
+    border: 1px solid var(--accent-color);
+    color: #ffffff;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    font-weight: 400;
+    font-family: "DM Sans", sans-serif;
+    text-transform: capitalize;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.search-btn:hover {
+    background-color: var(--accent-color-2);
+}
+
+.hero-image {
+    flex: 1 1 50%;
+}
+
+.hero-img {
+    position: relative;
+}
+
+.student-number-card {
+    background-color: #ffffff;
+    padding: 20px 40px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1.3rem;
+    font-weight: 400;
+    border-radius: 3px;
+    position: absolute;
+    top: 559px;
+    right: 130px;
+}
+
+/* Trust Section Start */
+
+.trust {
+    padding: 30px 0;
+}
+
+.trust-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+
+}
+
+.trust-card {
+    border: 1px solid #717171;
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 260px;
+    background-color: #ffffff;
+}
+
+.trust-card span {
+    background-color: #FFEFEE;
+    color: #F26B65;
+    padding: 12px;
+    border-radius: 50%;
+    font-size: 24px;
+}
+
+.trust-card-2 span {
+    background-color: #ECEDFF;
+    color: #525FE1;
+}
+
+.trust-card-3 span {
+    background-color: #FDF3FA;
+    color: #57216C;
+}
+
+.trust-card-4 span {
+    background-color: #EAFEFF;
+    color: #5494C0;
+}
+
+.trust-card h2 {
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.trust-card p {
+    font-weight: 400;
+}
